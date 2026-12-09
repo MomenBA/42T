@@ -1,0 +1,66 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The lease requires a notice period of THREE (3) MONTHS under Article 6.1.
+
+However, Article L-213 of the Housing Code of the Galactic Union provides specific situations in which the notice period can be reduced to one month.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: YES.
+
+- Reasons:
+
+1. High-demand rental area:
+The rented property is located in Light City, Ursa Minor Beta, which is explicitly listed as a high-demand rental area in the appendix of the Housing Code.
+
+2. Employer relocation:
+The tenant's employer, Lumio, is relocating its headquarters from Light City to Magrathea, and the tenant is following the company.
+
+- Article(s) of the Housing Code:
+
+Article L-213, paragraphs 1 and 2.
+
+The notice period is reduced to ONE MONTH.
+
+The tenant must mention the reason in the notice letter and provide supporting evidence when sending it, such as an official employer relocation letter.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: 7 December 2026
+- Estimated receipt by the landlord: 9 December 2026 (assuming a two-day delivery period).
+- Earliest possible departure: 9 January 2027.
+- Compatible with the move in 5 weeks: YES.
+
+- Explanation:
+
+According to Article L-214, the notice period starts on the day the landlord receives the notice letter, not the day it is sent.
+
+Since the tenant qualifies for a reduced one-month notice period under Article L-213, the notice period is calculated from the estimated receipt date of 9 December 2026.
+
+Therefore, the earliest expected departure date is 9 January 2027.
+
+The company relocation is planned in five weeks, approximately 11 January 2027, so the tenant can leave before the relocation date.
+
+According to Article L-215, the tenant only owes rent and charges for the duration of the notice period, unless a new tenant occupies the property earlier with the landlord's agreement.
+
+The actual departure date must be confirmed according to the landlord's real receipt date.
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires rent payment exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Imposes a penalty of 10% of the rent per week of delay. | Article L-220(b) |
+| Article 7.3 | Requires the tenant to insure the property exclusively with VOGON INSURANCE. | Article L-220(d) |
+| Article 7.5 | Completely prohibits keeping any pets, without the exception for dangerous species specified by law. | Article L-220(c) |
+
+CONCLUSION
+
+The tenant is legally entitled to a reduced one-month notice period because the property is located in a high-demand rental area and the tenant is relocating due to the employer's move.
+
+Four contractual clauses are forbidden under Article L-220 and are therefore deemed unwritten.
+
+The remaining provisions of the tenancy agreement continue to apply.
