@@ -1,0 +1,76 @@
+MESSAGE 1
+
+- Tool used: ChatGPT
+
+- Original prompt: write me an email for my boss
+
+- Result: ChatGPT asked me to clarify the purpose of the email and provided examples of possible email topics, such as requesting a meeting or providing a project update.
+
+- Improved prompt: Dear Marek,
+
+I hope you are doing well.
+
+As Lumio's headquarters relocation from Light City to Magrathea is approaching in five weeks, I would appreciate some clarification regarding the arrangements.
+
+Could you please confirm the exact moving date and time, and let me know what employees are expected to prepare before the move?
+
+I would also like to ask whether the company will cover any relocation expenses and what arrangements will be provided to support employees during the transition.
+
+Thank you for your time and assistance. I look forward to your guidance.
+
+Best regards,
+[Your Name]
+Project Manager
+Lumio
+
+- Result: ChatGPT generated a professional and polite email to Marek asking for clarification about the relocation date, employee preparations, relocation expenses, and support arrangements during the transition.
+
+- What made the difference: Providing the AI with specific context about my role, company, manager, and relocation situation, along with clear questions, helped it generate a relevant and useful email instead of asking for more information.
+
+---------------------------------------------------------------------------
+MESSAGE 2
+
+- Tool used: ChatGPT
+
+- Original prompt: dinner idea
+
+**- Result:**ChatGPT suggested several general dinner options, including grilled chicken with rice and salad, chicken Alfredo pasta, burgers, and shawarma wraps. It also asked whether I preferred a cheap, healthy, or fancy dinner.
+
+- Improved prompt: I am a project manager at Lumio and I live with my partner and two children aged 9 and 6. We are moving to Magrathea in five weeks, so we are busy packing our belongings.
+
+Suggest a practical dinner for my family of four.
+
+Requirements:
+- The meal should be quick and easy to prepare (maximum 30 minutes).
+- It should be suitable for both children and adults.
+- It should use simple and affordable ingredients.
+- It should require minimal cooking equipment and cleanup because we are packing our kitchen.
+- Include the ingredients, preparation steps, and estimated preparation time.
+
+Make the suggestion realistic for a busy family preparing to move house.
+
+**- Result:**ChatGPT suggested a one-pan chicken and vegetable pasta for four people. It provided ingredients, step-by-step preparation instructions, and estimated a total cooking time of 22 minutes using minimal kitchen equipment and cleanup.
+
+- What made the difference: The improved prompt provided information about my family, children, moving situation, budget, time limit, and cooking equipment, allowing the AI to suggest a practical meal that fits my daily needs.
+
+---------------------------------------------------------------------------
+MESSAGE 3
+
+- Tool used: ChatGPT
+
+- Original prompt: explain pensions
+
+- Result: ChatGPT provided a general explanation of pensions, including how they work, their different types, examples, and their importance after retirement. It also included information about Jordan's Social Security Corporation.
+
+- Improved prompt: My 9-year-old child asked me why their grandmother no longer works.
+Explain pensions in simple English that a 9-year-old can understand.
+Briefly explain retirement, why people receive pensions, and give a simple example involving a grandmother.
+Make the explanation friendly, interesting, and easy for a child to understand.
+
+- Result: ChatGPT explained pensions using simple language and a grandmother example. It described retirement, regular pension payments, and how pensions help people pay for their needs after they stop working.
+
+- What made the difference: Providing the child's age, context, and preferred explanation style helped the AI produce a simple and age-appropriate answer.
+
+
+
+                          "THE END"
