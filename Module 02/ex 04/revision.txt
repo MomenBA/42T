@@ -1,0 +1,16 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+A fraction tells us about equal parts of one whole.
+- The bottom number tells how many equal parts make the whole. It is called the denominator.
+- The top number tells how many of those parts we have. It is called the numerator.
+For example, in 3/8, the whole is split into 8 equal parts and we have 3 of them.
+
+AN EVERYDAY EXAMPLE
+Imagine a pizza cut into 4 equal slices. If you eat 1 slice, you ate 1/4 of the pizza. If you eat 2 slices, you ate 2/4. Two fourths is the same amount as one half: 2/4 = 1/2.
+
+REMEMBER
+- The parts must be equal in size.
+- Fractions can look different but show the same amount: 2/4 = 1/2.
+- To compare fractions with different bottom numbers, rename them with the same bottom number. For example, 1/2 = 3/6, and 3/6 is bigger than 2/6.
+- When the bottom numbers are the same, compare the top numbers.
