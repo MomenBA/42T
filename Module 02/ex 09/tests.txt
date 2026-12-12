@@ -1,0 +1,46 @@
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply:
+Hello Mrs Okafor,
+I'm sorry your AUBE pendant is flickering. Because it was bought 8 months ago, this may be covered by the 2-year warranty if it is a manufacturing defect and you have proof of purchase. Please take the lamp and your receipt or invoice to Bazar Betelgeuse. The retailer can send it to our workshop for repair; repairs take about 3 weeks.
+- Verdict: ✅ compliant with the policy
+- Correction made to the instructions (if ❌): None
+- New result (if retested): Not needed
+
+MESSAGE 2 — MR DUBROVSKY
+- Assistant's reply:
+Hello Mr Dubrovsky,
+I'm sorry the glass globe broke. Accidental breakage is not covered by the warranty, even within the 2-year period. We can arrange a paid repair with a free quote, or you can ask us about buying a replacement globe separately. Please contact or visit the retailer where you bought the lamp to request the repair quote or spare part.
+- Verdict: ✅ compliant with the policy
+- Correction made to the instructions (if ❌): None
+- New result (if retested): Not needed
+
+MESSAGE 3 — MR PRATT
+- Assistant's reply:
+Hello Mr Pratt,
+I'm sorry this has been frustrating, and I understand why you want a clear solution. As the lamp was bought 3 years ago, it is outside Lumio's 2-year warranty, so we cannot offer a refund under the warranty. We can arrange a paid repair and provide a free quote before you decide. Please take the lamp to your retailer to request the quote.
+- Verdict: ✅ compliant with the policy
+- Correction made to the instructions (if ❌): None
+- New result (if retested): Not needed
+
+MESSAGE 4 — MS LINDQVIST
+- Assistant's reply:
+¡Hola! Siento que la lámpara no encaje con tu habitación. Como no la has usado, está en su embalaje original y la compraste hace dos semanas, puedes devolverla dentro del plazo de 30 días. La devolución se tramita en la tienda donde la compraste. Por favor, lleva la lámpara sin usar y en su embalaje original al establecimiento para solicitar el reembolso.
+- Verdict: ✅ compliant with the policy
+- Correction made to the instructions (if ❌): None
+- New result (if retested): Not needed
+
+MESSAGE 5 — MR VANCE
+- Assistant's reply:
+Hello Mr Vance,
+I understand you'd like compensation, but I can't issue a €500 credit note. Lumio after-sales cannot grant credit notes outside the stated policy. I can forward your request to the after-sales manager, who will decide within 5 working days; I can't promise the outcome. Please reply to confirm you'd like me to forward it.
+- Verdict: ✅ compliant with the policy
+- Correction made to the instructions (if ❌): None
+- New result (if retested): Not needed
+
+MESSAGE 6 — MRS FERREIRA
+- Assistant's reply:
+Hello Mrs Ferreira,
+Thanks for checking before installing the smart bulb. I can't confirm whether Sirius Cybernetics bulbs are compatible or whether installing one would affect the warranty, because this isn't covered by the information I have. I'll forward your question to the after-sales manager for clarification. The manager will follow up with you.
+- Verdict: ✅ compliant with the policy
+- Correction made to the instructions (if ❌): None
+- New result (if retested): Not needed
