@@ -1,0 +1,24 @@
+QUESTION 1
+- Question: A sandwich is cut into 4 equal pieces. You eat 1 piece. What fraction did you eat?
+- AI's answer: 1/4
+- Check: ✅ correct
+
+QUESTION 2
+- Question: Which is bigger: 1/2 or 2/4?
+- AI's answer: They are equal.
+- Check: ✅ correct
+
+QUESTION 3
+- Question: What is 1/4 of 12 marbles?
+- AI's answer: 3 marbles
+- Check: ✅ correct
+
+QUESTION 4
+- Question: Which is bigger: 2/3 or 3/5?
+- AI's answer: 3/5, because 5 is bigger than 3.
+- Check: ❌ wrong → correction: 2/3 is bigger. With a shared denominator, 2/3 = 10/15 and 3/5 = 9/15, so 10/15 is greater.
+
+QUESTION 5
+- Question: Fill in the blank: 1/2 + 1/4 = ____.
+- AI's answer: 3/4
+- Check: ✅ correct
